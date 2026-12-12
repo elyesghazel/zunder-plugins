@@ -7,6 +7,7 @@
 # @zunder.description Search pass or gopass entries and copy passwords or usernames
 # @zunder.requires    wl-copy
 # @zunder.platforms   linux
+# @zunder.private
 # @zunder.setting     backend "pass or gopass (default: gopass if installed, else pass)"
 import json
 import os

@@ -5,6 +5,7 @@
 3. Headers in the first 30 lines: zunder's `name`, `prefix`, `glyph`, `mode` ([docs](https://github.com/elyesghazel/zunder/blob/main/docs/plugins.md)), plus:
    `# @zunder.description <one line>` (required), `# @zunder.requires <bin> ...`, `# @zunder.platforms linux macos`, `# @zunder.setting <key> "<help>"` (one per line, reaches the script as `ZUNDER_<KEY>`),
    `# @zunder.color #rrggbb` (the card and glyph colour in zunder; pick one no other plugin uses, mid-tone so it reads on dark and light themes).
+   `# @zunder.private` (no value; set it when results hold secrets or personal data: favorites and keybinds on them then never sync to the gist, needs zunder after 0.7.0).
 4. Add `<name>/README.md` with a short output example or a `screenshot.png`, and say what you could not test.
 5. Test with a few queries: `./<name>/<name> "query" | jq .`. Keep each call under 100 ms or cache.
 6. Run `python3 scripts/build-index.py --check` and `shellcheck` on sh/bash plugins; CI runs both on your PR.
