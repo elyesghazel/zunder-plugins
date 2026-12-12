@@ -9,8 +9,8 @@
       "glyph": "",
       "mode": "search",
       "file": "agenda/agenda",
-      "commit": "10958a5bdac13f74b593a0500ff7220313b458e7",
-      "sha256": "d14aa30005155a492636c7270da88af31e50dfad11c055546350ca1b15aae3ff",
+      "commit": "e0fb38d26f18c5d5b40af58ea5b11f458ed7ff62",
+      "sha256": "14a4c13b15957dc4dc57857abb4bb7f95999af6a1ee7be630ef209af7a6df26c",
       "requires": [],
       "platforms": [
         "linux",
@@ -175,8 +175,8 @@
       "glyph": "",
       "mode": "search",
       "file": "pass/pass",
-      "commit": "0e02c07cd43bf7e0f0ce6534e12b70f0cedc8b79",
-      "sha256": "72c7b9dc5959499ac4ef8ac9c551c7ea615cc628c8b73855a249364dbcca2597",
+      "commit": "e0fb38d26f18c5d5b40af58ea5b11f458ed7ff62",
+      "sha256": "13b3e0e11d6e090a0abfae5852f283e5a402a5a591a3fd77eedc0bc0c9a0af65",
       "requires": [
         "wl-copy"
       ],
